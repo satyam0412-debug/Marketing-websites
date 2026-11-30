@@ -1,8 +1,8 @@
 2026-10-22T15:59:38+09:00 FAILED to=abcde@gmail.com subject=New reservation request: Fri 23 Oct 2026, 19:00, 2 guests error=SMTP host, username or password is empty in admin/mail-config.php.
-2026-10-22T15:59:38+09:00 FAILED to=ownsystem57@gmail.com subject=We received your reservation request error=SMTP host, username or password is empty in admin/mail-config.php.
-2026-10-22T16:00:48+09:00 FAILED to=ownsystem57@gmail.com subject=Your reservation is confirmed error=SMTP host, username or password is empty in admin/mail-config.php.
+2026-10-22T15:59:38+09:00 FAILED to=abc00@gmail.com subject=We received your reservation request error=SMTP host, username or password is empty in admin/mail-config.php.
+2026-10-22T16:00:48+09:00 FAILED to=abcdr@gmail.com subject=Your reservation is confirmed error=SMTP host, username or password is empty in admin/mail-config.php.
 2026-10-22T07:01:13+00:00 FAILED to=abcde@gmail.com subject=Test email from your website error=SMTP host, username or password is empty in admin/mail-config.php.
-2026-10-22T16:01:45+09:00 FAILED to=ownsystem57@gmail.com subject=Your reservation is confirmed error=SMTP host, username or password is empty in admin/mail-config.php.
+2026-10-22T16:01:45+09:00 FAILED to=abcdefb@gmail.com subject=Your reservation is confirmed error=SMTP host, username or password is empty in admin/mail-config.php.
 2026-10-22T07:01:59+00:00 FAILED to=abcde@gmail.com subject=Test email from your website error=SMTP host, username or password is empty in admin/mail-config.php.
 2026-10-22T07:13:34+00:00 FAILED to=abcde@gmail.com subject=Test email from your website error=SMTP host, username or password is empty in admin/mail-config.php.
 2026-10-22T16:35:39+09:00 FAILED to=abcde@gmail.com subject=New reservation request: Tue 3 Nov 2026, 19:00, 5 guests error=SMTP host, username or password is empty in admin/mail-config.php.
