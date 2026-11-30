@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Careers | Masala House Osaka</title>
+<meta name="description" content="Join the Masala House team in Osaka. Apply for kitchen or hall staff by LINE or with our short online form.">
+<meta property="og:title" content="Careers | Masala House Osaka">
+<meta property="og:description" content="Join the Masala House team in Osaka. Apply for kitchen or hall staff by LINE or with our short online form.">
+<meta property="og:type" content="restaurant">
+<meta property="og:image" content="assets/og.jpg">
+<link rel="canonical" href="recruit.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2730%27 fill=%27%23E8A317%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 font-family=%27Georgia,serif%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%236B1E2E%27%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;700&family=Noto+Serif+JP:wght@600&family=Noto+Serif+KR:wght@600&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reservation.css">
+</head>
+<body data-page="recruit">
+<div id="site-header"></div>
+<main>
+<section class="section"><div class="wrap">
+<span class="label" data-i18n="nav_recruit"></span>
+<h1 data-i18n="rcTitle"></h1>
+<p class="lead" data-i18n="rcLead"></p>
+
+<div class="two" style="margin-top:2rem;align-items:start">
+
+  <!-- Left: open positions + LINE button -->
+  <div>
+    <h3 data-i18n="rcJobsTitle"></h3>
+    <ul>
+      <li data-i18n="rcJob1"></li>
+      <li data-i18n="rcJob2"></li>
+    </ul>
+    <p class="note" data-i18n="rcJobsNote"></p>
+
+    <h3 style="margin-top:2rem" data-i18n="rcLineTitle"></h3>
+    <p data-i18n="rcLineText"></p>
+    <div class="btn-row"><a id="rc-line" class="btn btn-primary" href="#" target="_blank" rel="noopener" data-i18n="rcLineBtn" hidden></a></div>
+  </div>
+
+  <!-- Right: application form (sent to apply.php) -->
+  <div class="rv-card">
+    <form id="rc-form">
+      <div id="rc-fields">
+        <h2 data-i18n="rcFormTitle"></h2>
+
+        <div class="rv-field">
+          <label for="rc-name" data-i18n="rvName"></label>
+          <input id="rc-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+        </div>
+        <div class="rv-field">
+          <label for="rc-age" data-i18n="rcAge"></label>
+          <input id="rc-age" name="age" type="number" inputmode="numeric" min="15" max="99" required>
+        </div>
+        <div class="rv-field">
+          <label for="rc-tel" data-i18n="phone"></label>
+          <input id="rc-tel" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" pattern="[0-9+\s\(\)\.\-]{8,40}" required>
+        </div>
+        <div class="rv-field">
+          <label for="rc-email" data-i18n="rvEmail"></label>
+          <input id="rc-email" name="email" type="email" autocomplete="email" maxlength="120" required>
+        </div>
+        <div class="rv-field">
+          <label for="rc-pos" data-i18n="rcPos"></label>
+          <select id="rc-pos" name="position" required style="width:100%;padding:.8rem 1rem;border:1.5px solid #D9CDB3;border-radius:12px;background:#fff;font:inherit">
+            <option value="" data-i18n="rcPosChoose"></option>
+            <option value="kitchen" data-i18n="rcPosKitchen"></option>
+            <option value="hall" data-i18n="rcPosHall"></option>
+            <option value="any" data-i18n="rcPosAny"></option>
+          </select>
+        </div>
+        <div class="rv-field">
+          <label for="rc-msg" data-i18n="rcMsg"></label>
+          <textarea id="rc-msg" name="message" rows="3" maxlength="500"></textarea>
+        </div>
+
+        <!-- Spam trap: hidden from real visitors -->
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0">
+
+        <label class="rv-check">
+          <input type="checkbox" id="rc-consent" required>
+          <span data-i18n="rcConsent"></span>
+        </label>
+        <p class="rv-error" id="rc-err" role="alert" hidden></p>
+
+        <div class="rv-actions">
+          <button type="submit" class="btn btn-primary" data-i18n="rcApply"></button>
+        </div>
+      </div>
+
+      <!-- Thank-you message (shown after a successful send) -->
+      <div class="rv-done" id="rc-done" hidden>
+        <div class="rv-seal" aria-hidden="true">✓</div>
+        <h2 data-i18n="rcDoneTitle"></h2>
+        <p id="rc-done-text"></p>
+      </div>
+    </form>
+  </div>
+
+</div>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="site-config.js"></script>
+<script src="menu-data.js"></script>
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+<script>
+/* Careers page: shows the LINE button and sends the application form to apply.php. */
+(function () {
+  var CFG = window.SITE_CONFIG || {}, I18N = window.I18N || { en: {} };
+  function t(key) {
+    var l = document.documentElement.lang;
+    return (I18N[l] && I18N[l][key]) || (I18N.en && I18N.en[key]) || '';
+  }
+
+  /* LINE button: only shown when a real https link is set as "line" in site-config.js */
+  var line = document.getElementById('rc-line');
+  if (/^https:\/\//i.test(CFG.line || '')) { line.href = CFG.line; line.hidden = false; }
+
+  var form = document.getElementById('rc-form'), err = document.getElementById('rc-err');
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (!form.reportValidity()) return;             // the browser shows what is missing
+    err.hidden = true;
+    var btn = form.querySelector('[type=submit]'); btn.disabled = true;
+
+    function v(id) { return document.getElementById(id).value.trim(); }
+    var payload = {
+      name: v('rc-name'), age: v('rc-age'), phone: v('rc-tel'), email: v('rc-email'),
+      position: v('rc-pos'), message: v('rc-msg'),
+      consent: document.getElementById('rc-consent').checked, lang: document.documentElement.lang,
+      website: form.elements['website'].value
+    };
+
+    fetch('apply.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+      .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
+      .then(function (res) {
+        btn.disabled = false;
+        if (res && res.ok) {
+          document.getElementById('rc-done-text').textContent = t('rcDoneText').replace('{name}', payload.name);
+          document.getElementById('rc-fields').hidden = true;
+          document.getElementById('rc-done').hidden = false;
+          return;
+        }
+        err.textContent = t(res && res.error === 'limit' ? 'rvErrLimit' : 'rvErrSend'); err.hidden = false;
+      })
+      .catch(function () { btn.disabled = false; err.textContent = t('rvErrSend'); err.hidden = false; });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+/* Reservations screen. Uses the colours and buttons from admin.css. */
+
+.rs-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.25rem; }
+.rs-tab {
+    display: inline-flex; align-items: center; gap: 0.45rem;
+    padding: 0.45rem 0.9rem; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--card); color: var(--ink); text-decoration: none; font-weight: 500;
+}
+.rs-tab:hover { border-color: var(--ink); }
+.rs-tab:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+.rs-tab[aria-current="page"] { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+.rs-count { min-width: 1.5rem; padding: 0 0.45rem; border-radius: 999px; background: var(--bg); color: var(--ink); font-size: 0.8rem; text-align: center; }
+.rs-tab[aria-current="page"] .rs-count { background: rgba(255, 255, 255, 0.25); color: var(--brand-ink); }
+.rs-tab.rs-alert:not([aria-current="page"]) .rs-count { background: var(--danger); color: #fff; font-weight: 700; }
+
+.rs-list { display: grid; gap: 0.9rem; }
+.rs-card {
+    padding: 1rem 1.1rem; background: var(--card);
+    border: 1px solid var(--line); border-left: 6px solid var(--line); border-radius: var(--radius);
+}
+.rs-card.rs-pending { border-left-color: #E0A21A; }
+.rs-card.rs-confirmed { border-left-color: var(--ok); }
+.rs-card.rs-cancelled { border-left-color: #9a9288; background: #fbf9f5; }
+.rs-card.rs-cancelled .rs-when { text-decoration: line-through; color: var(--muted); }
+
+.rs-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.9rem; }
+.rs-when { font-size: 1.25rem; font-weight: 700; }
+.rs-guests { font-weight: 600; }
+.rs-chip { padding: 0.1rem 0.55rem; border-radius: 999px; background: #FFF3D6; color: #7a4d00; font-size: 0.8rem; font-weight: 600; }
+.rs-status { margin-left: auto; padding: 0.15rem 0.65rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; background: var(--bg); }
+.rs-status-pending { background: #FFF1CC; color: #7a4d00; }
+.rs-status-confirmed { background: #DDF1E4; color: var(--ok); }
+.rs-status-cancelled { background: #ECE8E1; color: var(--muted); }
+
+.rs-body { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.6rem 1.5rem; margin: 0.8rem 0; }
+.rs-body dt { color: var(--muted); font-size: 0.8rem; }
+.rs-body dd { margin: 0; overflow-wrap: anywhere; }
+.rs-body a { color: inherit; text-underline-offset: 3px; }
+.rs-notes-box { grid-column: 1 / -1; }
+.rs-notes { white-space: pre-wrap; }
+
+.rs-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.rs-meta { color: var(--muted); font-size: 0.82rem; }
+.rs-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+
+/* Delete asks "are you sure?" using a plain details box, no script needed */
+.rs-del { display: inline-block; }
+.rs-del > summary { display: inline-block; padding: 0.3rem 0.7rem; font-weight: 400; list-style: none; }
+.rs-del > summary::-webkit-details-marker { display: none; }
+.rs-del-box { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.5rem; padding: 0.5rem 0.7rem; border: 1px solid var(--danger); border-radius: var(--radius); background: #fdecea; font-size: 0.9rem; }
+
+.rs-empty { padding: 2.5rem 1rem; text-align: center; color: var(--muted); background: var(--card); border: 1px dashed var(--line); border-radius: var(--radius); }
+
+@media (max-width: 560px) {
+    .rs-status { margin-left: 0; }
+    .rs-actions { width: 100%; }
+}

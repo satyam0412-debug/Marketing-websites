@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reserve & Contact | Masala House Osaka</title>
+<meta name="description" content="Reserve a table at Masala House or contact us by phone, email, LINE or Instagram.">
+<meta property="og:title" content="Reserve & Contact | Masala House Osaka">
+<meta property="og:description" content="Reserve a table at Masala House or contact us by phone, email, LINE or Instagram.">
+<meta property="og:type" content="restaurant">
+<meta property="og:image" content="assets/og.jpg">
+<link rel="canonical" href="contact.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2730%27 fill=%27%23E8A317%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 font-family=%27Georgia,serif%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%236B1E2E%27%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;700&family=Noto+Serif+JP:wght@600&family=Noto+Serif+KR:wght@600&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reservation.css">
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+<main>
+
+<section class="rv">
+
+  <!-- Left: photo (assets/reservation.jpg) + opening hours and contact details -->
+  <aside class="rv-visual">
+    <div class="rv-visual-in">
+      <h1 data-i18n="contactTitle"></h1>
+      <p class="rv-lead" data-i18n="contactLead"></p>
+      <dl class="rv-info">
+        <div><dt data-i18n="hours"></dt><dd data-hours></dd></div>
+        <div id="rv-phone-row"><dt data-i18n="phone"></dt><dd><a id="rv-phone" href="#"></a></dd></div>
+        <div><dt data-i18n="address"></dt><dd><span id="address-text"></span><a id="rv-map" class="rv-maplink" href="#" target="_blank" rel="noopener" data-i18n="openMap"></a></dd></div>
+      </dl>
+    </div>
+  </aside>
+
+  <!-- Right: reservation form -->
+  <section class="rv-panel">
+    <div class="rv-card">
+
+      <ol class="rv-steps" id="rv-steps">
+        <li data-step="1"><span class="rv-dot">1</span><span data-i18n="rvStep1"></span></li>
+        <li data-step="2"><span class="rv-dot">2</span><span data-i18n="rvStep2"></span></li>
+        <li data-step="3"><span class="rv-dot">3</span><span data-i18n="rvStep3"></span></li>
+      </ol>
+
+      <form id="rv-form" novalidate>
+        <!-- Honeypot: real visitors never see or fill this -->
+        <div class="rv-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <!-- Step 1: when -->
+        <div class="rv-step" data-step="1">
+          <h2 tabindex="-1" data-i18n="rvDate"></h2>
+
+          <div class="rv-cal">
+            <div class="rv-cal-head">
+              <button type="button" class="rv-icon" id="rv-prev">‹</button>
+              <strong id="rv-month" aria-live="polite"></strong>
+              <button type="button" class="rv-icon" id="rv-next">›</button>
+            </div>
+            <div class="rv-cal-grid rv-cal-week" id="rv-week" aria-hidden="true"></div>
+            <div class="rv-cal-grid" id="rv-grid"></div>
+          </div>
+          <p class="rv-error" id="rv-err-date" role="alert" hidden></p>
+
+          <h3 data-i18n="rvTime"></h3>
+          <div id="rv-times" class="rv-times"></div>
+          <p class="rv-error" id="rv-err-time" role="alert" hidden></p>
+
+          <h3 data-i18n="rvGuests"></h3>
+          <div class="rv-guests">
+            <button type="button" class="rv-icon" id="rv-minus">−</button>
+            <output id="rv-gout" aria-live="polite">2</output>
+            <button type="button" class="rv-icon" id="rv-plus">+</button>
+          </div>
+          <p class="note" id="rv-gnote" hidden></p>
+
+          <div class="rv-actions">
+            <button type="button" class="btn btn-primary" data-next data-i18n="rvContinue"></button>
+          </div>
+        </div>
+
+        <!-- Step 2: details -->
+        <div class="rv-step" data-step="2" hidden>
+          <h2 tabindex="-1" data-i18n="rvStep2"></h2>
+
+          <div class="rv-field">
+            <label for="rv-name" data-i18n="rvName"></label>
+            <input id="rv-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+            <p class="rv-error" id="rv-err-name" role="alert" hidden></p>
+          </div>
+          <div class="rv-field">
+            <label for="rv-tel" data-i18n="phone"></label>
+            <input id="rv-tel" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" required>
+            <p class="rv-error" id="rv-err-phone" role="alert" hidden></p>
+          </div>
+          <div class="rv-field">
+            <label for="rv-email" data-i18n="rvEmail"></label>
+            <input id="rv-email" name="email" type="email" autocomplete="email" maxlength="120" required>
+            <p class="rv-error" id="rv-err-email" role="alert" hidden></p>
+          </div>
+          <div class="rv-field">
+            <label for="rv-notes" data-i18n="rvNotes"></label>
+            <textarea id="rv-notes" name="notes" rows="3" maxlength="500"></textarea>
+          </div>
+
+          <div class="rv-actions">
+            <button type="button" class="btn btn-outline" data-back data-i18n="rvBack"></button>
+            <button type="button" class="btn btn-primary" data-next data-i18n="rvContinue"></button>
+          </div>
+        </div>
+
+        <!-- Step 3: review -->
+        <div class="rv-step" data-step="3" hidden>
+          <h2 tabindex="-1" data-i18n="rvReviewTitle"></h2>
+
+          <div class="rv-slip">
+            <div class="rv-slip-top">
+              <p class="rv-slip-date" id="rv-s-date"></p>
+              <p class="rv-slip-time" id="rv-s-time"></p>
+              <p class="rv-slip-guests" id="rv-s-guests"></p>
+            </div>
+            <dl class="rv-slip-bottom" id="rv-s-details"></dl>
+          </div>
+          <p class="note" data-i18n="rvReviewNote"></p>
+
+          <label class="rv-check">
+            <input type="checkbox" id="rv-consent">
+            <span data-i18n="rvConsent"></span>
+          </label>
+          <p class="rv-error" id="rv-err-consent" role="alert" hidden></p>
+          <p class="rv-error" id="rv-err-send" role="alert" hidden></p>
+
+          <div class="rv-actions">
+            <button type="button" class="btn btn-outline" data-back data-i18n="rvBack"></button>
+            <button type="submit" class="btn btn-primary" data-i18n="rvSend"></button>
+          </div>
+        </div>
+      </form>
+
+      <!-- Success -->
+      <div class="rv-done" id="rv-done" hidden>
+        <div class="rv-seal" aria-hidden="true">✓</div>
+        <h2 tabindex="-1" data-i18n="rvDoneTitle"></h2>
+        <p id="rv-done-text"></p>
+        <p class="note" id="rv-done-ref"></p>
+        <button type="button" class="btn btn-outline" id="rv-again" data-i18n="rvAgain"></button>
+      </div>
+
+    </div>
+  </section>
+</section>
+
+<!-- Direct contact buttons (filled by site.js: reservation link, call, email, LINE, Instagram) -->
+<section class="section rv-direct">
+  <div class="wrap">
+    <h2 data-i18n="rvDirect"></h2>
+    <div id="contact-actions" class="btn-row"></div>
+  </div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+<script src="site-config.js"></script>
+<script src="menu-data.js"></script>
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+<script src="reservation.js"></script>
+</body>
+</html>

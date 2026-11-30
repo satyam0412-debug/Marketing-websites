@@ -1,0 +1,26 @@
+[
+    {
+        "id": "A261027-E932",
+        "created": "2026-10-27T17:41:18+09:00",
+        "status": "new",
+        "name": "sammm",
+        "age": 18,
+        "phone": "1234567891234",
+        "email": "ownnnnn@gmail.com",
+        "position": "any",
+        "message": "",
+        "lang": "en"
+    },
+    {
+        "id": "A261027-879E",
+        "created": "2026-10-27T17:58:05+09:00",
+        "status": "new",
+        "name": "abcde",
+        "age": 15,
+        "phone": "1234567891234",
+        "email": "opqrs@gmail.com",
+        "position": "hall",
+        "message": "",
+        "lang": "en"
+    }
+]
